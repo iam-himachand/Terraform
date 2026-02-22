@@ -1,0 +1,1 @@
+My Terraform project to create the AWS resources using the modules function and I have created VPC and the subnets in two availabilty zone,EC2 and security groups , Loadbalancers and the target groups.
